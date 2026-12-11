@@ -1,14 +1,13 @@
 Hey! 👋 I'm Mi Guoliang.
----
 
-As a System Architect and Tech Leader in Securities Based Lending (SBL) software systems, I'm exploring best practices for AI-driven R&D processes and management evolution. I believe AI amplifies human potential rather than replacing it—transforming our role from executors to AI collaboration experts who master the art of working with intelligent systems.
+I maintain [AsyncScout](https://github.com/miguoliang/AsyncScout), a Python tool that collects remote opportunities for a short morning review.
 
-<img src="https://komarev.com/ghpvc/?username=miguoliang" alt="page views" />
+## Public work
 
-### 📊 Github Stats
-<a href='https://github.com/rahul-jha98/github-stats-transparent'>
-  
-![Stats Overview](https://raw.githubusercontent.com/miguoliang/github-stats-transparent/output/generated/overview.svg)
-![Most Used Languages](https://raw.githubusercontent.com/miguoliang/github-stats-transparent/output/generated/languages.svg)
+- [AsyncScout](https://github.com/miguoliang/AsyncScout) — the project I currently maintain. It collects remote opportunities for a short morning review.
+- [customer-email-agent](https://github.com/miguoliang/customer-email-agent) — a small TypeScript program that reads a customer email, chooses the next step, uses tools, and drafts a reply.
+- [tiny-coder](https://github.com/miguoliang/tiny-coder) — a sample project that fine-tunes a language model to write code.
 
-</a>
+[openclaw-never-forget-tasks](https://github.com/miguoliang/openclaw-never-forget-tasks) is no longer maintained.
+
+Previously, I worked as a system architect and tech lead on securities-based lending software systems.
