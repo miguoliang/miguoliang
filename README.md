@@ -10,14 +10,7 @@
 
 - [`enterprise-agent-runtime`](https://github.com/miguoliang/enterprise-agent-runtime) — 生产级企业智能体平台参考实现：LangGraph 多 Agent 编排与断点续传、MCP 工具治理与 RBAC / 人工审批、混合检索 RAG 与评测、统一模型网关与可观测。
 - [`ai-dev-efficiency-kit`](https://github.com/miguoliang/ai-dev-efficiency-kit) — AI-Native 研发提效与工作流自动化工具套件：Cursor / Claude Code Rules & Skills、自动化 AI Code Review 质量门禁、代码仓增量 RAG、YAML AI 决策工作流、AIOps 与 Token ROI 度量。
-
-### 其他公开项目
-
-- [`AsyncScout`](https://github.com/miguoliang/AsyncScout) — 收集远程机会、供清晨快速浏览的 Python 工具。
-- [`customer-email-agent`](https://github.com/miguoliang/customer-email-agent) — 对客户邮件分流、调用工具并起草回复的 TypeScript Agent。
-- [`tiny-coder`](https://github.com/miguoliang/tiny-coder) — 面向代码生成的语言模型微调示例。
-
-[`openclaw-never-forget-tasks`](https://github.com/miguoliang/openclaw-never-forget-tasks) 已归档，不再维护。
+- [`customer-email-agent`](https://github.com/miguoliang/customer-email-agent) — TypeScript Agent Loop 实战示例：客户邮件分流、工具调用、前置策略拦截、测试验证闭环与人工确认起草回复。
 
 ### 个人站点
 
@@ -35,14 +28,7 @@ Current focus: **production AI agent architecture** and **AI-native engineering 
 
 - [`enterprise-agent-runtime`](https://github.com/miguoliang/enterprise-agent-runtime) — Production-shaped enterprise agent platform reference implementation: LangGraph multi-agent orchestration and checkpoint resume, MCP tooling with RBAC and HITL approvals, hybrid RAG and eval, LiteLLM-compatible model gateway and OpenTelemetry.
 - [`ai-dev-efficiency-kit`](https://github.com/miguoliang/ai-dev-efficiency-kit) — AI-native engineering efficiency and workflow automation toolkit: Cursor / Claude Code rules and skills, MCP server, automated AI code review CI gate, incremental codebase RAG, YAML AI decision workflows, AIOps and token ROI telemetry.
-
-### Other Public Work
-
-- [`AsyncScout`](https://github.com/miguoliang/AsyncScout) — Python tool that collects remote opportunities for a short morning review.
-- [`customer-email-agent`](https://github.com/miguoliang/customer-email-agent) — TypeScript agent that triages customer emails, invokes tools, and drafts replies.
-- [`tiny-coder`](https://github.com/miguoliang/tiny-coder) — Sample project fine-tuning a language model for code generation.
-
-[`openclaw-never-forget-tasks`](https://github.com/miguoliang/openclaw-never-forget-tasks) is archived and no longer maintained.
+- [`customer-email-agent`](https://github.com/miguoliang/customer-email-agent) — TypeScript agent loop example: customer email triage, tool execution with pre-action policy guardrails, test-verified fixes, and human-in-the-loop reply drafting.
 
 ### Writing
 
